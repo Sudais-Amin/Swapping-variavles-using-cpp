@@ -9,6 +9,11 @@ int main(){
 int swap=a;
 	a=b;
 	b=swap;
+	cout<< "enter a"
+	cin>>a;
+	cout<< "enter b"
+	cin>>b;
+	
 	
 		cout<<"1st number(a)="<<a<<endl<<"2nd number(b)="<<b<<endl;
 
@@ -20,3 +25,4 @@ int swap=a;
 		
 	
 }
+
